@@ -1,0 +1,6 @@
+{
+  "name": "Dynamique de l'Ascenseur — Laboratoire de Mécanique L1",
+  "description": "Simulation physique interactive 2D de mécanique newtonienne : bilan des forces, PFD, poids apparent et cinématique d'un ascenseur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
